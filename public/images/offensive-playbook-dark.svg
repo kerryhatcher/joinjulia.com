@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="735" height="536" viewBox="0 0 735 536">
+  <title>Offensive football play diagram</title>
+  <defs>
+    <path id="hash-marks" d="M59 0v25m30-25v25m30-25v25m78-25v25m30-25v25m30-25v25m76-25v25m30-25v25m30-25v25m79-25v25m30-25v25m30-25v25m80-25v25m30-25v25m30-25v25"/>
+    <path id="sideline-marks" d="M0 104h20m-20 40h20m-20 72h20m-20 65h20m-20 73h20m-20 43h20m-20 35h20"/>
+    <path id="defender" d="M-10-10l20 20m0-20l-20 20"/>
+  </defs>
+  <g fill="none" stroke="#fff">
+    <path d="M20 18v501m138-501v501m136-501v501m140-501v501m139-501v501m141-501v501" stroke-width="5"/>
+    <g stroke-width="4">
+      <use href="#hash-marks" y="40"/>
+      <use href="#hash-marks" y="468"/>
+      <use href="#sideline-marks" x="20"/>
+      <use href="#sideline-marks" transform="translate(714 0) scale(-1 1)"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#d9f83c" stroke-width="7">
+    <circle cx="136" cy="378" r="16"/>
+    <circle cx="241" cy="393" r="16"/>
+    <circle cx="320" cy="393" r="16"/>
+    <circle cx="402" cy="393" r="16"/>
+    <circle cx="498" cy="393" r="16"/>
+    <circle cx="654" cy="397" r="16"/>
+    <use href="#defender" x="197" y="224"/>
+    <use href="#defender" x="215" y="328"/>
+    <use href="#defender" x="286" y="267"/>
+    <use href="#defender" x="362" y="190"/>
+    <use href="#defender" x="486" y="328"/>
+    <use href="#defender" x="506" y="259"/>
+    <use href="#defender" x="646" y="190"/>
+    <g stroke-linecap="round">
+      <path d="M138 348c4-57-6-110-72-153m5 18-7-19h20"/>
+      <path d="M320 363c3-40 0-69 34-94m-16 3 18-4-4 18"/>
+      <path d="M401 363c-11-141 63-197 209-273m-20-3 21 3-9 19"/>
+      <path d="M517 370c23-16 57-23 99-22m-12-11 14 11-14 12"/>
+      <path d="M654 367V247m-11 13 11-15 12 15"/>
+    </g>
+  </g>
+</svg>
