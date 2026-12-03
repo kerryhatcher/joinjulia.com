@@ -1,53 +1,130 @@
 // Julia's playbook, grouped into three sections. Wording follows her playbook
-// document (edit.pdf), lightly edited for the web. Source limits: PLAYBOOK_SOURCES.md.
+// updates (julia_changes.pdf), lightly edited for the web. Source limits: PLAYBOOK_SOURCES.md.
+
+export interface PlaybookItem {
+  text: string;
+  subitems?: string[];
+}
 
 export interface PlaybookSection {
   slug: string;
   number: string;
   title: string;
   summary: string;
-  items: string[];
+  items: PlaybookItem[];
 }
 
 export const playbookSections: PlaybookSection[] = [
   {
-    slug: 'demanding-transparency',
+    slug: 'infrastructure',
     number: '01',
-    title: 'Demanding Transparency',
-    summary: 'In order to demand transparency from our public officials, we must hold transparency as a radical value for ourselves.',
+    title: 'Building on Past Infrastructure Success',
+    summary: 'Hold transparency as a radical value, build on our Board of Elections and communications wins, and strengthen our fundraising, office, and internal processes.',
     items: [
-      'In order to demand transparency from our public officials, we must hold transparency as a radical value for ourselves. This means involving the community proactively on issues, and forming and publishing clear processes on how the committee made key decisions on endorsements or policies.',
-      'I’m grateful for this opportunity to stand on the shoulders of the leaders who have been doing this work for a long time. When we ran two years ago, Chair Scott and I did so on the shared values of honesty, transparency, and accountability. I’m grateful for the foundational infrastructure work we were able to do together to reactivate and reorganize the committee, including rewriting our local bylaws and restarting subcommittees. However, our visions for this party are vastly different. The days of people sitting in positions to enrich themselves or their friends are over.',
-      'Our committee will hold open, accessible hybrid meetings with a reliable internet connection so members can join the discussion in person or online. We’ll preserve meeting recordings and share them promptly with all members. Where appropriate, we’ll keep all meeting minutes and records available on our website so the community can stay involved, understand how we reached our decisions, and see how our post seat holders voted.',
+      {
+        text: 'In order to demand transparency from our public officials, we must hold transparency as a radical value for ourselves. This means involving the community proactively on issues, and forming and publishing clear processes on how the committee made key decisions on endorsements or policies.',
+      },
+      {
+        text: 'We’ll share our meetings by live-streaming them on a dedicated content-sharing platform for all members. We should have a dedicated, reliable internet connection so the committee can run Zoom meetings consistently with the link shared openly. Where appropriate, we should keep archives and records publicly available on our website so the community stays involved and knows how we reached our conclusions and how their post seat holders voted.',
+      },
+      {
+        text: 'Build on the recent successes we’ve seen at the local Board of Elections (BOE):',
+        subitems: [
+          'We preserved the nonpartisan fifth member seat.',
+          'We successfully fought off mass voter challenges that jeopardized students’ and unhoused people’s right to vote, then rewrote the policy to have Republicans foot the cost of careless challenges in the future.',
+          'With data from the Democratic National Committee (DNC), we successfully advocated for an additional early voting location starting in 2027.',
+          'Future expansions of voting access that can and need to happen at our local Board of Elections: a second Sunday of early voting, five early voting locations, and continuing to diversify our elected members.',
+        ],
+      },
+      {
+        text: 'Continue to build on our Comms subcommittee success:',
+        subitems: [
+          'After starting our social media platforms from scratch, we’ve achieved 1,000 Facebook followers and had a 40,000 monthly reach during GOTV.',
+          'We’ve recruited multiple young people to take leadership in the Comms subcommittee who lead and make content.',
+          'We can build this infrastructure to include issue-based content and educational content as well.',
+          'Switch our newsletter platform from Mailchimp.',
+        ],
+      },
+      {
+        text: 'Create a fundraising infrastructure with the finance subcommittee—including both corporate donations and grant work—that can sustain not only the committee, but also mutual aid events with community organizations.',
+      },
+      {
+        text: 'Clean out our storage unit and find a long-term office space that will be financially sustained through the fundraising infrastructure. Then update our Google listing to reflect it, along with a phone number staffed by the executive board to hear from constituents.',
+      },
+      {
+        text: 'Clarify our internal processes so that we can operate within the bylaws and focus more of our effort on the issues of substance instead of internal disagreements.',
+      },
     ],
   },
   {
-    slug: 'infrastructure',
+    slug: 'political-influence',
     number: '02',
-    title: 'Building on Our Recent Successes and Adding Infrastructure',
-    summary: 'Keep our voter outreach going, expand access to the ballot, and strengthen how the committee plans, raises funds, and serves the community.',
+    title: 'Building Political Influence',
+    summary: 'Build political influence that both influences policy and demands accountability—through strategic planning, lobbying training, subcommittee research, and local college partnerships.',
     items: [
-      'Sustain the network we built through GOTV, and channel that energy into long-term engagement by continuing the Knock Your Block program where the Coordinated Campaign is absent.',
-      'Expand voting access. We’ve secured four early voting locations. We’ll push for a fifth location and a second Sunday of early voting. We’ll keep working to diversify the Board of Elections (BOE) so it reflects our community.',
-      'Hold a post seat holder retreat in the first quarter of 2027 to set policy priorities and build a two-year operating strategic plan drawn from the National Democratic Training Committee.',
-      'Create a fundraising infrastructure that can not only sustain the committee, but also support mutual aid events with community organizations.',
-      'Clean out our storage unit and find a long-term office space that a fundraising infrastructure will financially sustain. Then update our Google listing to reflect it, with a phone number staffed by the executive board to hear from constituents.',
-      'Clarify our internal processes so that we can operate within the bylaws and focus more of our effort on the issues of substance instead of internal disagreements.',
-      'Improve our subcommittee infrastructure to create and disseminate accurate, relevant information, so we can more effectively exercise our political influence when meeting with elected officials. Our policy and legislative subcommittee will monitor government agencies and quasi-governmental organizations. We’ll teach members how to advocate and give them opportunities to practice at multiple advocacy days, both locally and at the Georgia State Capitol.',
+      {
+        text: 'Hold a post seat holder retreat in the first quarter of 2027 with the goal of setting policy priorities and building a two-year operating strategic plan drawn from the National Democratic Training Committee (NDTC).',
+      },
+      {
+        text: 'Expand our subcommittee infrastructure to create and disseminate accurate, relevant information so we can more effectively exercise our political influence when meeting with elected officials:',
+        subitems: [
+          'Educate members on how to advocate through sessions that specifically teach people how to lobby on issues that matter to them.',
+          'Attend and facilitate multiple advocacy days and opportunities for membership to lobby their elected officials.',
+          'Continue facilitating research and talking-point exchanges between the subcommittees to get issue-based content posted on Democratic social media pages and our website.',
+          'Cooperate with local colleges and institutions so students can earn credit for attending advocacy day, starting with existing College Dems chapters and then building out.',
+        ],
+      },
     ],
   },
   {
     slug: 'policy-agenda',
     number: '03',
-    title: 'Walking the Walk of a Bold Progressive Policy Agenda',
-    summary: 'Stand behind our neighbors’ priorities, build political influence heading into 2028, and hold candidates and elected officials accountable to our community.',
+    title: 'Walking the Walk of a Bold Progressive Policy Agenda & Get Democrats Elected',
+    summary: 'Keep our grassroots turnout network active, stand behind progressive policies for Middle Georgia, build the bench for every office, and win the 2028 mayorship.',
     items: [
-      'We should limit the committee’s use of AI and invest in local talent.',
-      'Make Middle Georgia a priority for the Democratic Party of Georgia (DPG), and ensure that our voters are not taken for granted: their voices are heard, and policies, programs, and investments meet the needs of Middle Georgians.',
-      'Being aggressively inclusive. Reports and websites of the Board of Elections (BOE), the Macon Water Authority (MWA), all other public entities, and this committee all need to be ADA (WCAG) compliant. We’ll provide food, childcare, and music at every meeting to welcome working families, and we’ll challenge ourselves to address the barriers that keep anyone from participating in the committee.',
-      'Taxes should be progressive, not regressive. We’ll campaign against the Other Local Option Sales Tax (OLOST), because property owners and corporations can afford this tax more than everyday consumers. We’ll advocate for removing the tax on food and oppose corporate tax breaks.',
-      'Engaging in all partisan and non-partisan races. We’ll lobby the Democratic Party of Georgia to change its bylaws so our committee can take part in these races more easily. In nonpartisan races, we’ll develop a process to ensure voters always have a progressive option and know which candidate that is.',
-      'Hearing and prioritizing our community’s changing values. We’ll hold 2-on-1 meetings to build relationships between organizations that last beyond any one person’s involvement.',
+      {
+        text: 'Sustain the incredible network we built through our Blue Wave GOTV and channel their energy into long-term engagement, continuing the Knock Your Block program where the Coordinated Campaign is absent. We know we will not be having a Coordinated Campaign for the mayor’s race.',
+      },
+      {
+        text: 'We should limit the committee’s use of AI and invest in local talent.',
+      },
+      {
+        text: 'Ensure priority for Middle Georgia in the Democratic Party of Georgia (DPG) and ensure that our voters are not taken for granted, that their voices are heard, and that policies, programs, and investments meet the needs of Middle Georgians.',
+      },
+      {
+        text: 'Being aggressively inclusive:',
+        subitems: [
+          'Reports and websites of the Board of Elections (BOE), the Macon Water Authority (MWA), all public entities, and this committee all need to be ADA (WCAG) compliant.',
+          'Bring food, activities and space for children, and music to every meeting to bring working families in, and challenge ourselves to address the barriers to every person participating in the committee.',
+          'Hit every geographic part of Macon—rotate meeting, tabling, and event spots to meet people in their community rather than expecting them to overcome barriers to come to us.',
+        ],
+      },
+      {
+        text: 'Taxes should be progressive, not regressive:',
+        subitems: [
+          'Campaign against the Other Local Option Sales Tax (OLOST), because property owners and corporations can afford this tax more than everyday consumers.',
+          'Advocate for removing the food tax and oppose more corporate tax breaks.',
+        ],
+      },
+      {
+        text: 'Engage in all partisan and non-partisan races. Lobby the DPG to change bylaws to make this easier, and develop a process within our committee to ensure voters always have a progressive option and are educated on who that is in nonpartisan races.',
+      },
+      {
+        text: 'Hear and prioritize our community’s changing values through 2-on-1 meetings to build lasting institutional relationships that will outlast a single person.',
+      },
+      {
+        text: 'Build the bench for every position:',
+        subitems: [
+          'Partner with organizations to educate candidates in our community for their positions.',
+          'Encourage our elected officials and leaders to work with local young people who may want to explore various careers in politics.',
+        ],
+      },
+      {
+        text: 'Connect with Young Dems chapters to align policy and advocacy opportunities, with the long-term goal of building a Macon-Bibb County Young Dems not associated with any institution.',
+      },
+      {
+        text: 'Win the mayorship in 2028 with a candidate who embodies our Bold Progressive Policy Agenda.',
+      },
     ],
   },
 ];
