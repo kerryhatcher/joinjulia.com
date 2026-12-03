@@ -1,23 +1,20 @@
 # Playbook source notes
 
-The playbook copy comes from Julia’s playbook document (`/home/kwhatcher/Downloads/edit.pdf`, supplied by the user on 2026-11-19). It supersedes the earlier pasted text. The homepage shows the three sections as rows, and each section has its own page under `/playbook/`. Wording is lightly edited for the web: arrow notes become sentences, and "I am" becomes "I’m".
+The playbook copy comes from Julia’s updated playbook document (`julia_changes.pdf`, supplied on 2026-12-03), which supersedes the earlier `edit.pdf` (2026-11-19). The homepage shows the three sections as rows, and each section has its own page under `/playbook/`. Wording is lightly edited for the web: arrow notes become sentences, and contractions like "we have" / "we will" follow natural web copy.
 
-No external sources are cited. No election dates, endorsements, policy mechanisms, or statistics have been added beyond her document.
+No external sources are cited. No election dates, endorsements, policy mechanisms, or statistics have been added beyond her document. The internal Timeline and NDTC template links at the end of the PDF are kept out of the public site.
 
 ## Sections
 
-1. Demanding Transparency (`/playbook/demanding-transparency/`): items a–c.
-2. Building on Our Recent Successes and Adding Infrastructure (`/playbook/infrastructure/`): items a–g.
-3. Walking the Walk of a Bold Progressive Policy Agenda (`/playbook/policy-agenda/`): items a–f.
+1. Building on Past Infrastructure Success (`/playbook/infrastructure/`): transparency, live-streamed/Zoom meetings and archives, Board of Elections wins and future voting-access expansions, Comms subcommittee wins and next steps, fundraising with the finance subcommittee, storage unit and long-term office, and internal bylaw processes.
+2. Build Political Influence (`/playbook/political-influence/`): Q1 2027 post seat holder retreat and two-year NDTC strategic plan, plus expanded subcommittee advocacy, lobbying sessions, research/talking-point exchanges, and college credit partnerships starting with College Dems.
+3. Walking the Walk of a Bold Progressive Policy Agenda & Get Democrats Elected (`/playbook/policy-agenda/`): Blue Wave GOTV and Knock Your Block, no data centers / no AI use in the committee, Middle Georgia priority in the DPG, aggressive inclusivity (WCAG, food/activities and space for children/music, rotating locations across Macon), progressive taxes (OLOST, food tax, corporate tax breaks), partisan and non-partisan races, 2-on-1 meetings, building the bench, Young Dems, and winning the 2028 mayorship.
 
-Abbreviations are expanded at first use on each page, using the names the user supplied: Board of Elections (BOE), Macon Water Authority (MWA), Democratic Party of Georgia (DPG), and Other Local Option Sales Tax (OLOST). GOTV and WCAG are kept as she wrote them.
+Abbreviations are expanded at first use on each page: Board of Elections (BOE), Democratic National Committee (DNC), National Democratic Training Committee (NDTC), Democratic Party of Georgia (DPG), Macon Water Authority (MWA), and Other Local Option Sales Tax (OLOST). GOTV, Comms, and WCAG are kept as she wrote them.
 
-## Differences from the earlier pasted text
+## Differences from the earlier `edit.pdf`
 
-- The PDF does not include "Lestercrats" or "self-enriching leaders." Its wording is "The days of people sitting in positions to enrich themselves or their friends are over."
-- The PDF's "Expanding voting access" item is now "Expand voting access," with the sentence split.
-- The user supplied revised wording for the 2028 mayorship goal. It introduces the three sections on the homepage and includes building the bench for every elected position.
-
-## Items to confirm with Julia before publishing
-
-- Section 1 names "Chair Scott." That is her wording, and it stays unless she says otherwise.
+- Julia struck the Chair Scott paragraph in Section 1; it has been removed from the site.
+- The former *Demanding Transparency* pillar was merged into Section 1 (*Building on Past Infrastructure Success*); `/playbook/demanding-transparency/` redirects to `/playbook/infrastructure/`.
+- Voting access, Comms subcommittee milestones, subcommittee lobbying/College Dems partnerships, rotating Macon event locations, building the bench, and Young Dems were added or expanded per her tracked changes.
+- "Childcare" was updated to "activities and space for children," and the AI bullet reflects her updated "no data centers / no AI use in our committee" wording.

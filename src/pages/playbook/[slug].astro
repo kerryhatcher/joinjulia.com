@@ -24,7 +24,10 @@ const title = `${section.title} | Julia Adele Callahan`;
     <header class="play-header">
       <div class="section-shell play-header-inner">
         <span class="play-page-number" aria-hidden="true">{section.number}</span>
-        <h1 id="play-heading">{section.title}</h1>
+        <div class="play-header-copy">
+          <h1 id="play-heading">{section.title}</h1>
+          <p class="play-header-summary">{section.summary}</p>
+        </div>
       </div>
     </header>
     <div class="section-shell play-body">
@@ -37,7 +40,12 @@ const title = `${section.title} | Julia Adele Callahan`;
               <path fill="currentColor" d="m11 25 5-5 8 8L42 5l5 4-22 29z" />
             </svg>
             <div>
-              {item.split('\n\n').map((paragraph) => <p>{paragraph}</p>)}
+              {item.text.split('\n\n').map((paragraph) => <p>{paragraph}</p>)}
+              {item.subitems && item.subitems.length > 0 && (
+                <ul class="play-subitems">
+                  {item.subitems.map((subitem) => <li>{subitem}</li>)}
+                </ul>
+              )}
             </div>
           </li>
         ))}
