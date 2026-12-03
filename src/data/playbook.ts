@@ -86,7 +86,7 @@ export const playbookSections: PlaybookSection[] = [
         text: 'Sustain the incredible network we built through our Blue Wave GOTV and channel their energy into long-term engagement, continuing the Knock Your Block program where the Coordinated Campaign is absent. We know we will not be having a Coordinated Campaign for the mayor’s race.',
       },
       {
-        text: 'No data centers in our community—and no AI use in our committee.',
+        text: 'We should limit the committee’s use of AI and invest in local talent.',
       },
       {
         text: 'Ensure priority for Middle Georgia in the Democratic Party of Georgia (DPG) and ensure that our voters are not taken for granted, that their voices are heard, and that policies, programs, and investments meet the needs of Middle Georgians.',
