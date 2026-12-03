@@ -59,7 +59,7 @@ export const playbookSections: PlaybookSection[] = [
   {
     slug: 'political-influence',
     number: '02',
-    title: 'Build Political Influence',
+    title: 'Building Political Influence',
     summary: 'Build political influence that both influences policy and demands accountability—through strategic planning, lobbying training, subcommittee research, and local college partnerships.',
     items: [
       {
